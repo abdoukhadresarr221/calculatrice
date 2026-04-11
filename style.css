@@ -1,0 +1,80 @@
+body{
+    background-color: dimgrey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    color: white;
+}
+
+section{
+    text-align: center;
+    background-color: black;
+    color: white;
+    width: 150px;
+    height: 300px;
+    border-radius: 10px;
+}
+
+.Calculatrice{
+    background-color: rgb(241, 154, 4);
+    border-radius: 1500px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-bottom: 50px;
+    height: 40px;
+    margin: 5px;
+    color: white;
+}
+
+.nombre{
+    background-color: rgb(138, 136, 136);
+    display: grid;
+    margin-top: 10px;
+    height: 70px;
+    box-sizing: border-box;
+}
+
+input{
+    margin-left: 0px ; 
+    box-sizing: border-box;
+    height: 100%;
+    width: 100%;
+}
+
+.button{
+    display: grid;
+    gap: 5px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.si-souf{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+button{
+    background: black;
+    border-radius: 1500px;
+    color: white;
+    cursor: pointer;
+}
+
+.orange{
+    background-color: rgb(166, 73, 40);
+    cursor: pointer;
+}
+
+.blanc{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+h4{
+    margin: 0px;
+}
+
